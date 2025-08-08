@@ -1,0 +1,10 @@
+streamlit==1.35.0
+pandas==2.2.2
+plotly==5.22.0
+prophet==1.1.5
+pydantic==1.10.15  # required for Prophet + Streamlit compatibility
+
+# Optional but useful for data manipulation (used in many data projects)
+numpy==1.26.4
+
+
